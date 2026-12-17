@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1 (2026-12-17)
+
+- The import map lists local modules in path order. Servers that listed their files in different orders rendered different maps, so Turbo reloaded the page whenever a response came from another server.
+
 ## 0.5.0 (2026-11-17)
 
 - `jspm:check` fails when a file in `vendor/jspm` differs from what jspm.io serves, not only when it's missing.
