@@ -65,7 +65,8 @@ module Jspm
     end
 
     def digests
-      paths = load_path.assets.map { |asset| [asset.logical_path, asset.digested_path] }
+      assets = load_path.assets.sort_by(&:logical_path)
+      paths = assets.map { |asset| [asset.logical_path, asset.digested_path] }
       modules =
         paths.select do |logical_path, _digested_path|
           MODULE_EXTENSIONS.include?(logical_path.extname)
