@@ -1,0 +1,22 @@
+name: Dependabot rebase
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+jobs:
+  rebase:
+    runs-on: ubuntu-latest
+    steps:
+      # Dependabot rebases on its own only when a PR conflicts, so a PR that is
+      # merely behind main would never satisfy the up-to-date rule.
+      - run: |
+          gh pr list --repo "$REPO" --author app/dependabot --json number,mergeStateStatus \
+            --jq '.[] | select(.mergeStateStatus == "BEHIND") | .number' |
+            xargs -I{} gh pr comment {} --repo "$REPO" --body '@dependabot rebase'
+        env:
+          GH_TOKEN: ${{ secrets.DEPENDABOT_REBASE_TOKEN }}
+          REPO: ${{ github.repository }}
