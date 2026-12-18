@@ -294,26 +294,26 @@
   resolved "https://registry.yarnpkg.com/@jspm/fetch/-/fetch-0.1.0.tgz#ac0ff80fb2d0899741e5068390cdb462b0635edc"
   integrity sha512-R749VLq+2zRvaYOrBz8JQaeahWmjOQH9tnvp6896WHhcsFwV7bJOEXiz56EMi34DxJZTLdFUFkrtjOC5Pw3zXQ==
 
-"@jspm/generator@^2.18.1":
-  version "2.18.1"
-  resolved "https://registry.yarnpkg.com/@jspm/generator/-/generator-2.18.1.tgz#0bf9450b860b190deaaab54ef86dabcd0b2e8954"
-  integrity sha512-5VC9QWDW7F7VJu5r0m07yRV3eqYxokj4arsvw57ogZGGloITgeKMZWUXORLz9RWvGbrgHbxz16rtFnfA07lMsg==
+"@jspm/generator@^2.19.1":
+  version "2.19.1"
+  resolved "https://registry.yarnpkg.com/@jspm/generator/-/generator-2.19.1.tgz#434541f0150fbf232937ddd52545fd4ec7c2e761"
+  integrity sha512-bUHeb3i4HUBYbXNinfDFJwL+lGnuEw2TO87JUnm3BWd3LCzWnNUJH6tzON4yKJAI4g8imbf7LH2dwICfxiGpIQ==
   dependencies:
     "@babel/core" "^7.24.7"
     "@babel/plugin-syntax-import-attributes" "^7.24.7"
     "@babel/preset-typescript" "^7.24.7"
     "@jspm/fetch" "^0.1.0"
-    "@jspm/import-map" "^1.5.1"
+    "@jspm/import-map" "^1.5.2"
     es-module-lexer "^3.0.1"
     minimatch "^10.0.1"
     pako "^2.1.0"
     sver "^2.0.1"
     tar-stream "^3.1.6"
 
-"@jspm/import-map@^1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@jspm/import-map/-/import-map-1.5.1.tgz#b1012ff372f92b446aa8f9c56212ba4be0a169d1"
-  integrity sha512-O+W/C6kj3YLpJdF3kPvZSdfUXjE4AySJLA5PsCaslEZeZiJVVwjoS9xVqA9iycdwS6zThP9sfh31URwSL9x9ag==
+"@jspm/import-map@^1.5.2":
+  version "1.5.2"
+  resolved "https://registry.yarnpkg.com/@jspm/import-map/-/import-map-1.5.2.tgz#b2a51d64da8401e0fe502b58f5bf84dd276d8cab"
+  integrity sha512-9yqyP4DsWttaLnrxtn9xA92Cik3kgbZnaL2FXPgcoi5vDyois1qW7/fvPyINWrpmMlaLMAivc72nNzqQ1eA5og==
 
 "@orchidjs/sifter@^1.1.0":
   version "1.1.0"
